@@ -61,3 +61,8 @@ npm run build
 
 The rules, physics and dog behavior are in `src/sim` and run without any graphics. Drawing is in `src/render`, menus in `src/ui`.
 To tune a dog, edit `src/sim/breeds.ts`. The course is the `COURSE` list in `src/sim/course.ts`.
+
+## License
+
+The game's own code is under the [MIT License](LICENSE).
+The built file also includes three.js, Rapier and the Barlow fonts, each under its own license: see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
